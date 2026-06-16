@@ -1,8 +1,8 @@
-# Alky-Wallet 💰
+# Alky-Wallet 
 
 Billetera digital web interactiva que permite a los usuarios gestionar sus finanzas de manera segura y sencilla. Aplicación educativa construida con HTML5, CSS3, JavaScript vanilla y Bootstrap 5.
 
-## 📋 Tabla de Contenidos
+## Tabla de Contenidos
 
 - [Descripción](#descripción)
 - [Características](#características)
@@ -15,28 +15,28 @@ Billetera digital web interactiva que permite a los usuarios gestionar sus finan
 - [Funcionalidades Detalladas](#funcionalidades-detalladas)
 - [Autor](#autor)
 
-## 📝 Descripción
+## Descripción
 
 **Alky-Wallet** es una aplicación web de billetera digital que simula operaciones financieras básicas. Permite a los usuarios realizar depósitos, enviar dinero, consultar transacciones e iniciar sesión. La aplicación utiliza almacenamiento local del navegador para persistencia de datos.
 
-## ✨ Características
+## Características
 
-- ✅ **Autenticación de usuario** - Login con validación de credenciales
-- ✅ **Gestión de balance** - Visualización y actualización del saldo disponible
-- ✅ **Depósitos** - Ingreso de dinero a la cuenta con confirmación
-- ✅ **Transferencias** - Envío de dinero a otros usuarios
-- ✅ **Historial de transacciones** - Registro completo de operaciones
-- ✅ **Interfaz responsiva** - Compatible con dispositivos móviles y desktop
-- ✅ **Diseño intuitivo** - Navegación clara y fácil de usar
-- ✅ **Validación de datos** - Verificación de inputs antes de procesar operaciones
+- **Autenticación de usuario** - Login con validación de credenciales
+- **Gestión de balance** - Visualización y actualización del saldo disponible
+- **Depósitos** - Ingreso de dinero a la cuenta con confirmación
+- **Transferencias** - Envío de dinero a otros usuarios
+- **Historial de transacciones** - Registro completo de operaciones
+- **Interfaz responsiva** - Compatible con dispositivos móviles y desktop
+- **Diseño intuitivo** - Navegación clara y fácil de usar
+- **Validación de datos** - Verificación de inputs antes de procesar operaciones
 
-## 🔧 Requisitos
+## Requisitos
 
 - Navegador web moderno (Chrome, Firefox, Safari, Edge)
 - Conexión a Internet (para cargar Bootstrap y CDNs)
 - JavaScript habilitado en el navegador
 
-## 🚀 Instalación
+## Instalación
 
 ### Opción 1: Clonar el repositorio
 
@@ -66,7 +66,7 @@ php -S localhost:8000
 
 Luego acceder a: `http://localhost:8000`
 
-## 💻 Uso
+## Uso
 
 1. **Inicio**: Abre `index.html` en tu navegador
 2. **Login**: Navega a "Login" e ingresa las credenciales de prueba
@@ -74,7 +74,7 @@ Luego acceder a: `http://localhost:8000`
 4. **Transferencia**: Ve a "Enviar Dinero" para transferir fondos
 5. **Historial**: Consulta "Transacciones" para ver tu registro de operaciones
 
-## 📁 Estructura del Proyecto
+## Estructura del Proyecto
 
 ```
 0054-1-g1-abp/
@@ -100,7 +100,7 @@ Luego acceder a: `http://localhost:8000`
 └── README.md                  # Este archivo
 ```
 
-## 🛠️ Tecnologías
+## Tecnologías
 
 | Tecnología | Versión | Propósito |
 |-----------|---------|----------|
@@ -114,7 +114,7 @@ Luego acceder a: `http://localhost:8000`
 - **Bootstrap CSS**: https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css
 - **Bootstrap JS**: https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js
 
-## 🔐 Credenciales de Prueba
+## Credenciales de Prueba
 
 Para acceder a la aplicación, usa las siguientes credenciales:
 
@@ -125,7 +125,7 @@ Para acceder a la aplicación, usa las siguientes credenciales:
 
 > **Nota**: Estas son credenciales simuladas únicamente para fines educativos.
 
-## 🎯 Funcionalidades Detalladas
+## Funcionalidades Detalladas
 
 ### 1. Autenticación (Login)
 - Validación de email y contraseña
@@ -161,7 +161,7 @@ Para acceder a la aplicación, usa las siguientes credenciales:
 - [assets/js/transactions.js](assets/js/transactions.js)
 - [assets/js/transactions.fragment.js](assets/js/transactions.fragment.js)
 
-## 🎨 Diseño y Estilos
+## Diseño y Estilos
 
 - **Clase `.sin-flechas`**: Elimina las flechas de los inputs numéricos en navegadores Chrome, Firefox y Safari
 - **Diseño responsivo**: Se adapta a pantallas de todos los tamaños
@@ -169,22 +169,22 @@ Para acceder a la aplicación, usa las siguientes credenciales:
 
 **Archivo**: [assets/css/style.css](assets/css/style.css)
 
-## 🧪 Almacenamiento
+## Almacenamiento
 
 La aplicación utiliza **localStorage** del navegador para:
 - Persistencia de transacciones entre sesiones
 - Almacenamiento de balance actualizado
 - Registro de operaciones históricas
 
-## 📱 Compatibilidad
+## Compatibilidad
 
-- ✅ Chrome/Chromium (versión 90+)
-- ✅ Firefox (versión 88+)
-- ✅ Safari (versión 14+)
-- ✅ Edge (versión 90+)
-- ✅ Navegadores móviles modernos
+- Chrome/Chromium (versión 90+)
+- Firefox (versión 88+)
+- Safari (versión 14+)
+- Edge (versión 90+)
+- Navegadores móviles modernos
 
-## 🔄 Flujo de la Aplicación
+## Flujo de la Aplicación
 
 ```
 ┌─────────────┐
@@ -197,15 +197,15 @@ La aplicación utiliza **localStorage** del navegador para:
       └─→ Transactions → (Historial) → Ver operaciones
 ```
 
-## 🚨 Limitaciones y Consideraciones
+## Limitaciones y Consideraciones
 
-- ❗ No incluye validación avanzada de seguridad
-- ❗ Las credenciales están hardcodeadas (solo para educación)
-- ❗ No hay conexión con backend real
-- ❗ Los datos se pierden si se limpia el localStorage
-- ❗ No implementa encriptación de datos
+- No incluye validación avanzada de seguridad
+- Las credenciales están hardcodeadas (solo para educación)
+- No hay conexión con backend real
+- Los datos se pierden si se limpia el localStorage
+- No implementa encriptación de datos
 
-## 🔮 Mejoras Futuras
+## Mejoras Futuras
 
 - [ ] Backend real con base de datos
 - [ ] Autenticación segura con tokens JWT
@@ -218,7 +218,7 @@ La aplicación utiliza **localStorage** del navegador para:
 - [ ] Dashboard con gráficos de gastos
 - [ ] Integración con APIs de bancos reales
 
-## 📝 Notas de Desarrollo
+## Notas de Desarrollo
 
 ### Variables Globales
 - `balanceInicial`: Balance inicial del usuario (100,000)
@@ -236,16 +236,16 @@ Se utilizan para confirmaciones y notificaciones al usuario.
 - `submit`: Para procesamiento de formularios
 - `addEventListener`: Para capturar eventos de usuario
 
-## 📞 Soporte
+## Soporte
 
 Para reportar bugs o sugerencias, contacta al desarrollador o abre un issue en el repositorio.
 
-## 📄 Licencia
+## Licencia
 
 Este proyecto es de código abierto y puede ser utilizado libremente con fines educativos.
 
 ---
 
 **Versión**: 1.0.0  
-**Última actualización**: Junio 2024  
+**Última actualización**: Junio 2026  
 **Desarrollado para**: Educación en Desarrollo Web Frontend
