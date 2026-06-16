@@ -1,0 +1,11 @@
+/* Quitar flechas en Chrome, Safari, Edge */
+.sin-flechas::-webkit-inner-spin-button,
+.sin-flechas::-webkit-outer-spin-button {
+    appearance: none;
+    margin: 0;
+}
+
+/* Quitar flechas en Firefox y demás (actualizado)*/
+.sin-flechas {
+    appearance: textfield;
+}
